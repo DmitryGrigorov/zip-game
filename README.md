@@ -36,17 +36,17 @@ Start at **1**, move through neighboring squares, and reach every numbered tile 
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="public/2.jpg" alt="How to play guide for Zip Path Puzzle" width="260"><br>
+      <img src="public/2.png" alt="How to play guide for Zip Path Puzzle" width="260"><br>
       <strong>Learn in seconds</strong><br>
       <sub>Three simple rules are all you need.</sub>
     </td>
     <td align="center" width="33%">
-      <img src="public/1.jpg" alt="A Zip Path Puzzle in progress" width="260"><br>
+      <img src="public/1.png" alt="A Zip Path Puzzle in progress" width="260"><br>
       <strong>Find the route</strong><br>
       <sub>Drag, rethink, undo, and keep moving.</sub>
     </td>
     <td align="center" width="33%">
-      <img src="public/3.jpg" alt="Completed Zip Path Puzzle with completion dialog" width="260"><br>
+      <img src="public/3.png" alt="Completed Zip Path Puzzle with completion dialog" width="260"><br>
       <strong>Complete the path</strong><br>
       <sub>Fill every square and beat your time.</sub>
     </td>
