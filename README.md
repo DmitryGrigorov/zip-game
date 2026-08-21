@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="public/1.jpg" alt="Zip Path Puzzle gameplay showing an orange path connecting numbered tiles" width="340">
+  <img src="public/3.png" alt="Zip Path Puzzle gameplay showing an orange path connecting numbered tiles" width="340">
 </p>
 
 <p align="center">
